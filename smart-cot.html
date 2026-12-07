@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Smart cot device | LittleGuardian</title>
+<meta name="description" content="LittleGuardian helps parents track feeding, sleep, growth and milestones, monitor the baby's room with a smart cot hub, and share clear reports with their paediatrician. Available in English, Sinhala, Tamil, French and Spanish.">
+<meta name="theme-color" content="#14234a">
+<link rel="icon" href="favicon.png" type="image/png">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LittleGuardian">
+<meta property="og:description" content="Understand your baby, not just watch them. Care tracking, room monitoring and doctor-ready reports in five languages.">
+<meta property="og:image" content="og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&family=Noto+Sans+Sinhala:wght@500&family=Noto+Sans+Tamil:wght@500&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="is-loading page-sub">
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-growth" viewBox="0 0 24 24"><path d="M4 19V5M4 19h16M8 15l4-4 3 3 5-6"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-2.9-5.4 2.9 1.1-6L3.2 9.4l6.1-.8z"/></symbol>
+    <symbol id="i-wave" viewBox="0 0 24 24"><path d="M3 12h2M7 8v8M11 5v14M15 9v6M19 11v2"/></symbol>
+    <symbol id="i-temp" viewBox="0 0 24 24"><path d="M14 14.8V5a2 2 0 0 0-4 0v9.8a4 4 0 1 0 4 0zM12 9v7"/></symbol>
+    <symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M6 18l2.5-2.5M15.5 8.5L18 6"/></symbol>
+    <symbol id="i-doc" viewBox="0 0 24 24"><path d="M7 3h7l5 5v13H7zM14 3v5h5M10 13h6M10 17h6"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></symbol>
+  </defs>
+</svg>
+
+<div class="loader" id="loader" role="status" aria-label="Loading LittleGuardian">
+  <div class="loader__orbit" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="loader__orbit loader__orbit--b" aria-hidden="true"><i></i></div>
+  <div class="loader__inner">
+    <div class="loader__ring"><svg viewBox="0 0 170 170" aria-hidden="true"><defs><linearGradient id="lg-grad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14234a"/><stop offset=".5" stop-color="#5aaee6"/><stop offset="1" stop-color="#cdc3f0"/></linearGradient></defs><circle class="trk" cx="85" cy="85" r="80"/><circle class="prog" id="loader-ring" cx="85" cy="85" r="80"/></svg><img src="logo-mark.png" width="94" height="91" alt=""></div>
+    <p class="loader__brand">LittleGuardian</p>
+    <p class="loader__tag">Growing together, caring smarter.</p>
+    <div class="loader__bar"><div id="loader-fill"></div></div>
+    <div class="loader__meta"><span id="loader-step">Preparing your space</span><span class="loader__pct"><span id="loader-pct">0</span>%</span></div>
+  </div>
+</div>
+<script>try{if(sessionStorage.getItem("lg-seen")){document.getElementById("loader").remove();document.body.classList.remove("is-loading")}}catch(e){}</script>
+
+<a class="skip" href="#main">Skip to main content</a>
+
+<header class="topbar" id="topbar">
+  <div class="wrap topbar__row">
+    <a class="brand" href="index.html"><img src="logo-mark.png" width="36" height="35" alt=""><span>LittleGuardian</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span class="sr">Menu</span></button>
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html">Home</a>
+      <a href="about.html">About us</a>
+      <a href="features.html">Features</a>
+      <a href="how-it-works.html">How it works</a>
+      <a href="development.html">Infant development</a>
+      <a class="active" aria-current="page" href="smart-cot.html">Smart cot device</a>
+      <a href="health-monitoring.html">Health monitoring</a>
+      <a href="reports.html">Reports</a>
+      <a href="contact.html">Contact us</a>
+      <a class="btn btn--sm" href="contact.html">Get started</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="sec sec--navy" id="smart-cot" aria-labelledby="cot-h">
+  <div class="wrap split">
+    <img class="rounded reveal" src="images/hub-device.png" width="1280" height="920" loading="lazy" alt="Illustration of the LittleGuardian hub with a glowing LED ring, a microphone and a temperature sensor.">
+    <div class="reveal">
+      <h2 id="cot-h">The LittleGuardian smart cot hub</h2>
+      <p class="lead">A small device that sits by the cot and reports what is happening in the room. It is in development; the specifications below describe what it is designed to do.</p>
+      <ul class="spec">
+        <li><svg><use href="#i-temp"/></svg><b>Temperature and humidity</b>Readings with alerts at the limits you choose.</li>
+        <li><svg><use href="#i-wave"/></svg><b>Cry detection</b>Cry or not, how long and how often. It does not guess the cause.</li>
+        <li><svg><use href="#i-heart"/></svg><b>Audio</b>Plays a lullaby or a recorded parent's voice. No raw audio is stored.</li>
+        <li><svg><use href="#i-lock"/></svg><b>Connection to the app</b>Readings are buffered if Wi-Fi drops, with an optional SMS backup.</li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap demo reveal" id="demo">
+    <div>
+      <h3>Try a room alert</h3>
+      <p>Set your own limit, then move the slider to see how the hub and app would react. UK safer-sleep guidance suggests a sleep room of 16 to 20 °C (<a href="https://www.wwl.nhs.uk/media/Temperature%20fact%20sheet%20Lullaby%20Trust.pdf">The Lullaby Trust</a>).</p>
+      <form id="demo-form" novalidate>
+        <label for="limit">Alert me above (°C)</label>
+        <input type="number" id="limit" min="16" max="36" step="0.5" value="24" inputmode="decimal">
+        <label for="room-temp">Room temperature now</label>
+        <input type="range" id="room-temp" min="16" max="36" step="0.5" value="22" aria-describedby="temp-out">
+      </form>
+      <p class="hint">Demo only. The real hub reads a sensor in the baby's room.</p>
+    </div>
+    <div class="demo__out" aria-live="polite">
+      <div class="hub-mini" id="hub-mini" aria-hidden="true"><span></span></div>
+      <p class="big-temp" id="temp-out">22.0 °C</p>
+      <div class="meter" aria-hidden="true"><div class="meter-fill" id="meter-fill"></div><div class="meter-limit" id="meter-limit"></div></div>
+      <p class="status status--ok" id="temp-status">Within your limit</p>
+      <p class="hint" id="temp-detail">The hub light stays calm and no alert is sent.</p>
+    </div>
+  </div>
+</section>
+</main>
+<aside class="next"><div class="wrap"><a href="health-monitoring.html"><span><small>Next page</small>Health monitoring</span><span class="arr" aria-hidden="true">&#8250;</span></a></div></aside>
+
+
+<footer class="footer">
+  <div class="wrap footer__grid">
+    <div><a class="brand brand--light" href="index.html"><span>LittleGuardian</span></a></div>
+    <nav aria-label="Footer"><h4>Explore</h4><a href="about.html">About us</a><a href="features.html">Features</a><a href="how-it-works.html">How it works</a><a href="smart-cot.html">Smart cot device</a><a href="reports.html">Reports</a></nav>
+    <div><h4>Contact</h4><a href="mailto:littleguardian2026@gmail.com">littleguardian2026@gmail.com</a><a href="https://www.facebook.com/profile.php?id=61596934643668&amp;mibextid=wwXIfr">Facebook</a><a href="https://www.instagram.com/little_guardian.for_you?gwpx=MXVqNWY4Nnp3amF0aA==">Instagram</a></div>
+  </div>
+  <div class="wrap">
+    <details class="privacy" id="privacy"><summary>Privacy notice</summary>
+      <p><b>What we collect:</b> the name, email address, role, language and optional message you enter in the waitlist form.</p>
+      <p><b>Why:</b> to contact you about LittleGuardian and to understand who wants it. We do not sell or share your details.</p>
+      <p><b>Your rights:</b> you can ask us to see, correct or delete your details at any time by emailing the address above. We handle personal data in line with Sri Lanka's Personal Data Protection Act, No. 9 of 2022.</p>
+    </details>
+    <p class="disclaim">LittleGuardian supports early awareness and informed decisions. It does not diagnose conditions and does not replace advice from a doctor. If you are worried about your baby, contact a health professional.</p>
+    <p class="copy">© <span id="year">2026</span> LittleGuardian team. Student project.</p>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
